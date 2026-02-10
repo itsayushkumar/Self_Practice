@@ -16,6 +16,7 @@ const calculator = {
 };
 
 console.log("hello first commit");
+var a=100;
 
 console.log("5 + 3 =", calculator.add(5, 3));
 console.log("10 * 2 =", calculator.multiply(10, 2));
