@@ -15,5 +15,7 @@ const calculator = {
     divide: (a, b) => (b !== 0 ? a / b : "Cannot divide by zero")
 };
 
+console.log("hello first commit");
+
 console.log("5 + 3 =", calculator.add(5, 3));
 console.log("10 * 2 =", calculator.multiply(10, 2));
